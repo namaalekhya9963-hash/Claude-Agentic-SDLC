@@ -8,6 +8,8 @@ This changelog tracks changes to agents, skills, documentation, workflow configu
 
 ### Added
 
+- Added docs/reviewer-checklist.md with requirements, code review, verification and PR approval checks.
+
 - Initial project documentation structure for Claude Agentic SDLC.
 - SDLC lifecycle documentation covering requirements, architecture, design review, implementation planning, implementation, code review, verification and PR preparation.
 - Project-level instructions in `CLAUDE.md`.

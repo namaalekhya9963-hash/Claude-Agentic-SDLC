@@ -144,3 +144,7 @@ A prepared PR description does not mean a PR has been published.
 This repository contains the existing documentation synchronization application and an evolving Copilot-based SDLC configuration.
 
 See `docs/approvals.md` for the authoritative lifecycle status.
+
+## 9. Reviewer Checklist
+
+See [docs/reviewer-checklist.md](docs/reviewer-checklist.md) before approving changes.
