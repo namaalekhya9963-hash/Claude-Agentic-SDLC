@@ -9,3 +9,7 @@ npm-debug.log*
 docs/requirements-copy.md
 .DS_Store
 Thumbs.db
+
+# Generated runtime state
+.claude/state/
+.github/state/
