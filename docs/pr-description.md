@@ -134,3 +134,5 @@ Completing the SDLC stages or preparing this document does not automatically aut
 ## 9. Changelog
 
 See the Unreleased section in `CHANGELOG.md`.
+
+Reviewer checklist: [docs/reviewer-checklist.md](reviewer-checklist.md)
