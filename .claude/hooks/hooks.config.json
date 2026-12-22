@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "stages": {
+    "1": { "name": "Requirements", "agent": "requirements-agent", "artifacts": ["docs/requirements.md"] },
+    "2": { "name": "Architecture", "agent": "architecture-agent", "artifacts": ["docs/architecture.md"] },
+    "3": { "name": "Design Review", "agent": "design-review-agent", "artifacts": ["docs/design-review.md"] },
+    "4": { "name": "Implementation Planning", "agent": "planning-agent", "artifacts": ["docs/impl-plan.md"] },
+    "5": { "name": "Implementation", "agent": "implementation-agent", "artifacts": ["src/", "scripts/", "tests/", "package.json"] },
+    "6": { "name": "Code Review", "agent": "code-review-agent", "artifacts": ["docs/code-review.md"] },
+    "7": { "name": "Verification", "agent": "verification-agent", "artifacts": ["docs/verification.md"] },
+    "8": { "name": "Pull Request Preparation", "agent": "pr-agent", "artifacts": ["docs/pr-description.md"] }
+  },
+  "hardBlockFromStage": 5,
+  "ledgerPath": "docs/approvals.md",
+  "exemptions": [
+    {
+      "path": "tests/hooks.test.js",
+      "expires": "2027-01-31",
+      "reason": "Temporary: lets Phase 3 build its own test file before stage 5 is approved. Removed as the final Phase 3 step."
+    }
+  ],
+  "h3": {
+    "watched": ["src/", "scripts/", "tests/", "package.json"],
+    "testCommand": "npm test",
+    "heartbeatMs": 2000,
+    "testBudgetMs": 60000,
+    "cleanupWindowMs": 10000,
+    "ownerWatchdogMs": 90000,
+    "hookTimeoutMs": 120000,
+    "snapshotFirstMs": 1000,
+    "snapshotEveryMs": 5000,
+    "staleHeartbeatMs": 10000,
+    "gcAfterMs": 3600000,
+    "maxFiles": 5000,
+    "maxBytes": 52428800,
+    "testFaults": false
+  },
+  "h4": { "enabled": true }
+}

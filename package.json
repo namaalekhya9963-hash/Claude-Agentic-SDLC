@@ -1,0 +1,14 @@
+{
+  "name": "claude-agentic-sdlc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "sync": "node scripts/sync-docs.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
